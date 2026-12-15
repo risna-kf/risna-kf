@@ -114,15 +114,17 @@
 <br /><br />
 
 <!-- Connect Section -->
-### Let's Build Together
+### 📬 Let's Connect
 
 <p align="center">
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-121824?style=for-the-badge&logo=linkedin&logoColor=22D3EE" alt="LinkedIn" /></a>&nbsp;
-  <a href="https://x.com/YOUR_X_HANDLE" target="_blank"><img src="https://img.shields.io/badge/X-121824?style=for-the-badge&logo=x&logoColor=22D3EE" alt="X" /></a>&nbsp;
-  <a href="https://instagram.com/YOUR_INSTAGRAM" target="_blank"><img src="https://img.shields.io/badge/Instagram-121824?style=for-the-badge&logo=instagram&logoColor=22D3EE" alt="Instagram" /></a>&nbsp;
-  <a href="https://tiktok.com/@YOUR_TIKTOK" target="_blank"><img src="https://img.shields.io/badge/TikTok-121824?style=for-the-badge&logo=tiktok&logoColor=22D3EE" alt="TikTok" /></a>&nbsp;
-  <a href="https://youtube.com/@YOUR_YOUTUBE" target="_blank"><img src="https://img.shields.io/badge/YouTube-121824?style=for-the-badge&logo=youtube&logoColor=22D3EE" alt="YouTube" /></a>&nbsp;
-  <a href="mailto:risnakf14@gmail.com"><img src="https://img.shields.io/badge/risnakf14%40gmail.com-22D3EE?style=for-the-badge&logo=gmail&logoColor=042F2E" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/fathima-risna-1040b7263/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0891B2?style=for-the-badge&logoColor=white" alt="LinkedIn" /></a>&nbsp;
+  <a href="https://risna-portfolio-xi.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-22D3EE?style=for-the-badge&logo=vercel&logoColor=042F2E" alt="Portfolio" /></a>&nbsp;
+  <a href="mailto:risnakf14@gmail.com"><img src="https://img.shields.io/badge/Email-0891B2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;
+  <a href="https://www.fiverr.com/risnadeveloper" target="_blank"><img src="https://img.shields.io/badge/Fiverr-34D399?style=for-the-badge&logo=fiverr&logoColor=042F2E" alt="Fiverr" /></a>
+</p>
+
+<p align="center">
+  <em>"Building real-world products, one commit at a time."</em> ⚡
 </p>
 
 <br />
