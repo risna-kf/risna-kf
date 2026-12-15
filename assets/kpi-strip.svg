@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 92" width="960" height="92" role="img" aria-label="Key Metrics Strip">
+  <!-- KPI 1 -->
+  <rect x="144" y="6" width="212" height="80" rx="12" fill="#121824" stroke="#232D3F" stroke-width="1.5" />
+  <text x="250" y="42" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#22D3EE">7+</text>
+  <text x="250" y="66" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#94A3B8">Shipped Apps</text>
+
+  <!-- KPI 2 -->
+  <rect x="374" y="6" width="212" height="80" rx="12" fill="#121824" stroke="#232D3F" stroke-width="1.5" />
+  <text x="480" y="42" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#34D399">51.6k</text>
+  <text x="480" y="66" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#94A3B8">Clinical Records ML</text>
+
+  <!-- KPI 3 -->
+  <rect x="604" y="6" width="212" height="80" rx="12" fill="#121824" stroke="#232D3F" stroke-width="1.5" />
+  <text x="710" y="42" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#FBBF24">6+</text>
+  <text x="710" y="66" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#94A3B8">AI &amp; Cloud Certs</text>
+</svg>

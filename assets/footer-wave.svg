@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 96" width="960" height="96" role="img" aria-label="Aurora Waving Footer">
+  <defs>
+    <clipPath id="footerClip">
+      <rect x="0" y="0" width="960" height="96" rx="16" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#footerClip)">
+    <rect x="0" y="0" width="960" height="96" fill="#0D121B" />
+    <path d="M0,38 C160,76 320,0 480,38 C640,76 800,10 960,38 L960,96 L0,96 Z" fill="#34D399" fill-opacity="0.24" />
+    <path d="M0,54 C192,12 384,82 576,44 C768,6 864,66 960,48 L960,96 L0,96 Z" fill="#22D3EE" fill-opacity="0.40" />
+    <path d="M0,68 C240,36 432,88 672,60 C816,44 896,70 960,62 L960,96 L0,96 Z" fill="#0891B2" />
+  </g>
+</svg>

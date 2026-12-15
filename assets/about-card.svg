@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 226" width="960" height="226" role="img" aria-label="About Me Bento Card">
+  <rect x="1" y="1" width="958" height="224" rx="16" fill="#121824" stroke="#232D3F" stroke-width="1.5" />
+
+  <!-- Header -->
+  <text x="32" y="44" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#F1F5F9">About Me</text>
+  <text x="928" y="42" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="12.5" font-weight="500" fill="#22D3EE">Ampara, Sri Lanka</text>
+
+  <!-- Summary -->
+  <text x="32" y="78" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" fill="#94A3B8">
+    Final-year B.Sc. (Hons) Computer Science &amp; Technology undergraduate at <tspan fill="#F1F5F9" font-weight="600">Uva Wellassa University</tspan>
+  </text>
+  <text x="32" y="102" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" fill="#94A3B8">
+    (GPA 3.20/4.00). I engineer full-stack web &amp; mobile products and production AI/ML systems.
+  </text>
+
+  <line x1="32" y1="126" x2="928" y2="126" stroke="#232D3F" stroke-width="1" />
+
+  <!-- Column 1: Building (Cyan) -->
+  <circle cx="42" cy="158" r="10" fill="#182030" stroke="#22D3EE" stroke-width="1.2" />
+  <path d="M42,152 L45,160 L42,158.5 L39,160 Z" fill="#22D3EE" />
+  <text x="62" y="158" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#94A3B8">
+    <tspan fill="#F1F5F9" font-weight="600">Building:</tspan> ResolveAI (agentic RAG IT
+  </text>
+  <text x="62" y="178" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#94A3B8">
+    support) &amp; ACGS Admissions Platform
+  </text>
+
+  <!-- Column 2: Research (Mint) -->
+  <circle cx="344" cy="158" r="10" fill="#182030" stroke="#34D399" stroke-width="1.2" />
+  <path d="M342,153 L346,153 M343,153 L340,162 L348,162 L345,153" fill="none" stroke="#34D399" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="364" y="158" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#94A3B8">
+    <tspan fill="#F1F5F9" font-weight="600">Research:</tspan> Explainable ML (XGBoost &amp;
+  </text>
+  <text x="364" y="178" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#94A3B8">
+    SHAP) for ceftriaxone resistance
+  </text>
+
+  <!-- Column 3: Awards (Amber) -->
+  <circle cx="654" cy="158" r="10" fill="#182030" stroke="#FBBF24" stroke-width="1.2" />
+  <path d="M650,154 L658,154 L657,159 C656,161 652,161 651,159 Z M654,160 L654,163 M651,163 L657,163" fill="none" stroke="#FBBF24" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="674" y="158" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#94A3B8">
+    <tspan fill="#F1F5F9" font-weight="600">Awards:</tspan> 1st Runner-Up Cybersecurity
+  </text>
+  <text x="674" y="178" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#94A3B8">
+    2025 (Google.org) • Editor @ FOSS UWU
+  </text>
+</svg>
