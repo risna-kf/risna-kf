@@ -74,13 +74,17 @@
 
 <br />
 
-<!-- Featured Projects 2x2 Bento Grid -->
+<!-- Featured Projects 2x4 Bento Grid -->
 ### 🚀 Featured Projects
 
 <p align="center">
-  <a href="https://github.com/risna-kf?tab=repositories&q=ResolveAI"><img src="./assets/project-resolveai.svg" alt="ResolveAI" width="48%" /></a>&nbsp;&nbsp;<a href="https://github.com/risna-kf?tab=repositories&q=ACGS"><img src="./assets/project-acgs.svg" alt="ACGS Platform" width="48%" /></a>
+  <a href="https://github.com/risna-kf?tab=repositories&q=ResolveAI" target="_blank"><img src="./assets/project-resolveai.svg" alt="ResolveAI" width="48%" /></a>&nbsp;&nbsp;<a href="https://acgs-web-tan.vercel.app/" target="_blank"><img src="./assets/project-acgs.svg" alt="ACGS Platform" width="48%" /></a>
   <br /><br />
-  <a href="https://github.com/risna-kf?tab=repositories&q=MKB"><img src="./assets/project-mkb.svg" alt="MKB-Smart" width="48%" /></a>&nbsp;&nbsp;<a href="https://github.com/risna-kf?tab=repositories"><img src="./assets/project-ml.svg" alt="Explainable ML Research" width="48%" /></a>
+  <a href="https://drive.google.com/file/d/1LpyAI8v7b-VKAkQYpzyfjCQEFTWFsNwX/view" target="_blank"><img src="./assets/project-mkb.svg" alt="MKB-Smart" width="48%" /></a>&nbsp;&nbsp;<a href="https://lnkd.in/p/gKc_z-Qa" target="_blank"><img src="./assets/project-garagecore.svg" alt="GarageCore" width="48%" /></a>
+  <br /><br />
+  <a href="https://lnkd.in/gbPF4eq5" target="_blank"><img src="./assets/project-serendip.svg" alt="Serendip Waves" width="48%" /></a>&nbsp;&nbsp;<a href="https://lnkd.in/p/gxxeWanh" target="_blank"><img src="./assets/project-playchrono.svg" alt="PlayChrono" width="48%" /></a>
+  <br /><br />
+  <a href="https://risna-portfolio-xi.vercel.app/" target="_blank"><img src="./assets/project-portfolio.svg" alt="Developer Portfolio" width="48%" /></a>&nbsp;&nbsp;<a href="https://github.com/risna-kf?tab=repositories" target="_blank"><img src="./assets/project-ml.svg" alt="Explainable ML Research" width="48%" /></a>
 </p>
 
 <br />

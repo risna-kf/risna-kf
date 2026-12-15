@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 176" width="468" height="176" role="img" aria-label="Serendip Waves Project Card">
+  <rect x="1" y="1" width="466" height="174" rx="14" fill="#121824" stroke="#232D3F" stroke-width="1.5" />
+  <text x="24" y="40" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#F1F5F9">Serendip Waves</text>
+  <rect x="352" y="21" width="92" height="24" rx="12" fill="#182030" stroke="#232D3F" stroke-width="1" />
+  <text x="398" y="37" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="500" fill="#34D399">Full-Stack</text>
+  <text x="24" y="76" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">Full-stack cruise booking platform with responsive</text>
+  <text x="24" y="98" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">interfaces, modular RESTful APIs &amp; MongoDB.</text>
+  <text x="24" y="148" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="12" font-weight="500" fill="#A7F3D0">React • Node.js • Express • MongoDB • Tailwind</text>
+</svg>
