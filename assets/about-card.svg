@@ -7,10 +7,10 @@
 
   <!-- Summary -->
   <text x="32" y="78" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" fill="#94A3B8">
-    Final-year B.Sc. (Hons) Computer Science &amp; Technology undergraduate at <tspan fill="#F1F5F9" font-weight="600">Uva Wellassa University</tspan>
+    Final-year B.Sc. (Hons) Computer Science &amp; Technology undergraduate at <tspan fill="#F1F5F9" font-weight="600">Uva Wellassa University of Sri Lanka</tspan>.
   </text>
   <text x="32" y="102" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" fill="#94A3B8">
-    (GPA 3.20/4.00). I engineer full-stack web &amp; mobile products and production AI/ML systems.
+    I build full-stack web &amp; cross-platform mobile apps, RESTful APIs, and production AI/RAG systems.
   </text>
 
   <line x1="32" y1="126" x2="928" y2="126" stroke="#232D3F" stroke-width="1" />
