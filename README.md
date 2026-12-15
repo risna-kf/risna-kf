@@ -24,30 +24,52 @@
 ### 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py&theme=dark" width="34" height="34" alt="Python" title="Python" />&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=java&theme=dark" width="34" height="34" alt="Java" title="Java" />&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=js&theme=dark" width="34" height="34" alt="JavaScript" title="JavaScript" />&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=ts&theme=dark" width="34" height="34" alt="TypeScript" title="TypeScript" />&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=react&theme=dark" width="34" height="34" alt="React / React Native" title="React / React Native" />&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="34" height="34" alt="Next.js" title="Next.js" />&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="34" height="34" alt="Tailwind CSS" title="Tailwind CSS" />&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="34" height="34" alt="Node.js" title="Node.js" />&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=express&theme=dark" width="34" height="34" alt="Express.js" title="Express.js" />&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=fastapi&theme=dark" width="34" height="34" alt="FastAPI" title="FastAPI" />&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=django&theme=dark" width="34" height="34" alt="Django" title="Django" />
+  <strong>Languages</strong>
   <br /><br />
-  <img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="34" height="34" alt="PostgreSQL" title="PostgreSQL" />&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="34" height="34" alt="MySQL" title="MySQL" />&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="34" height="34" alt="MongoDB" title="MongoDB" />&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=firebase&theme=dark" width="34" height="34" alt="Firebase" title="Firebase" />&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=prisma&theme=dark" width="34" height="34" alt="Prisma" title="Prisma" />&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=docker&theme=dark" width="34" height="34" alt="Docker" title="Docker" />&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=aws&theme=dark" width="34" height="34" alt="AWS" title="AWS" />&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=azure&theme=dark" width="34" height="34" alt="Microsoft Azure" title="Microsoft Azure" />&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=vercel&theme=dark" width="34" height="34" alt="Vercel" title="Vercel" />&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=git&theme=dark" width="34" height="34" alt="Git" title="Git" />&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=github&theme=dark" width="34" height="34" alt="GitHub" title="GitHub" />&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=postman&theme=dark" width="34" height="34" alt="Postman" title="Postman" />
+  <img src="https://skillicons.dev/icons?i=py&theme=dark" width="36" height="36" alt="Python" title="Python" />&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=java&theme=dark" width="36" height="36" alt="Java" title="Java" />&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=js&theme=dark" width="36" height="36" alt="JavaScript" title="JavaScript" />&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=ts&theme=dark" width="36" height="36" alt="TypeScript" title="TypeScript" />&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="36" height="36" alt="SQL / MySQL" title="SQL / MySQL" />
+  <br /><br />
+  <strong>Frontend &amp; Mobile</strong>
+  <br /><br />
+  <img src="https://skillicons.dev/icons?i=react&theme=dark" width="36" height="36" alt="React / React Native" title="React / React Native" />&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="36" height="36" alt="Next.js" title="Next.js" />&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=vite&theme=dark" width="36" height="36" alt="Vite" title="Vite" />&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="36" height="36" alt="Tailwind CSS" title="Tailwind CSS" />&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=html&theme=dark" width="36" height="36" alt="HTML5" title="HTML5" />&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=css&theme=dark" width="36" height="36" alt="CSS3" title="CSS3" />
+  <br /><br />
+  <strong>Backend &amp; Databases</strong>
+  <br /><br />
+  <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="36" height="36" alt="Node.js" title="Node.js" />&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=express&theme=dark" width="36" height="36" alt="Express.js" title="Express.js" />&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=fastapi&theme=dark" width="36" height="36" alt="FastAPI" title="FastAPI" />&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=django&theme=dark" width="36" height="36" alt="Django" title="Django" />&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="36" height="36" alt="PostgreSQL" title="PostgreSQL" />&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="36" height="36" alt="MongoDB" title="MongoDB" />&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=firebase&theme=dark" width="36" height="36" alt="Firebase" title="Firebase" />&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=prisma&theme=dark" width="36" height="36" alt="Prisma" title="Prisma" />
+  <br /><br />
+  <strong>AI / ML</strong>
+  <br /><br />
+  <img src="https://skillicons.dev/icons?i=sklearn&theme=dark" width="36" height="36" alt="Scikit-learn" title="Scikit-learn" />&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Pandas-121824?style=for-the-badge&logo=pandas&logoColor=22D3EE" height="36" alt="Pandas" />&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/LangChain-121824?style=for-the-badge&logo=langchain&logoColor=34D399" height="36" alt="LangChain" />&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Gemini-121824?style=for-the-badge&logo=googlegemini&logoColor=22D3EE" height="36" alt="Google Gemini" />
+  <br /><br />
+  <strong>Cloud, DevOps &amp; Tools</strong>
+  <br /><br />
+  <img src="https://skillicons.dev/icons?i=aws&theme=dark" width="36" height="36" alt="AWS" title="AWS" />&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=azure&theme=dark" width="36" height="36" alt="Microsoft Azure" title="Microsoft Azure" />&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=docker&theme=dark" width="36" height="36" alt="Docker" title="Docker" />&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=vercel&theme=dark" width="36" height="36" alt="Vercel" title="Vercel" />&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=githubactions&theme=dark" width="36" height="36" alt="GitHub Actions" title="GitHub Actions" />&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=git&theme=dark" width="36" height="36" alt="Git" title="Git" />&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=github&theme=dark" width="36" height="36" alt="GitHub" title="GitHub" />&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=postman&theme=dark" width="36" height="36" alt="Postman" title="Postman" />&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=ps&theme=dark" width="36" height="36" alt="Adobe Photoshop" title="Adobe Photoshop" />
 </p>
 
 <br />
